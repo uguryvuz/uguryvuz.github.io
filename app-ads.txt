@@ -1,0 +1,2 @@
+# app-ads.txt: AdMob -> Uygulamalar -> app-ads.txt sekmesinin verdigi tek satiri buraya yapistir
+# (google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0 bicimindedir). Bu aciklama satirlari kalabilir.
